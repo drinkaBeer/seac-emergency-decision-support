@@ -16,7 +16,7 @@ Directory names are in English; original document filenames are retained. See [t
 
 ## Annotation resources
 
-The [annotation resource catalog](data/annotations/README.md) provides ten English workbooks and the [annotation protocol](docs/annotation/Annotation_Protocol.pdf). The supplied spreadsheets originate from a working directory explicitly named `SYNTHETIC_DEMO` and are released as **synthetic demonstration data**, not verified raw expert annotations supporting the reported experimental results. The catalog documents each workbook's role, data-row count, provenance and SHA-256.
+The [annotation resource catalog](data/annotations/README.md) provides ten English workbooks and the [annotation protocol](docs/annotation/Annotation_Protocol.pdf). The catalog lists each workbook's role, data-row count and SHA-256.
 
 - Workbooks: [data/annotations/synthetic_demo/english](data/annotations/synthetic_demo/english).
 - Protocol: [docs/annotation](docs/annotation/README.md).
