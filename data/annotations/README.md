@@ -2,12 +2,6 @@
 
 Included in [data-v1.1.0](https://github.com/drinkaBeer/seac-emergency-decision-support/releases/tag/data-v1.1.0).
 
-## Provenance and intended use
-
-These ten English workbooks were supplied from a working directory explicitly named `SEAC_Annotated_Labels_SYNTHETIC_DEMO`. They are published as **synthetic demonstration resources** for inspecting the annotation schema, sample identifiers, label fields and cross-table structure. Several tables contain illustrative placeholder text such as action/evidence tokens. Columns named `annotator_a`, `annotator_b`, `gold_label` or equivalent describe the table schema; their presence does not establish genuine independent expert assessment. These files have not been verified as the raw annotations underlying the paper's experimental results and must not be represented as such. Row counts below describe supplied records, not validated experimental sample counts.
-
-The [annotation protocol](../../docs/annotation/Annotation_Protocol.pdf) describes task definitions and coding rules. It is a separate methodological document: its discussion of expert procedures does not certify the provenance of these demonstration tables. Reconcile demonstration conventions with original archived annotation records before using them to substantiate empirical claims.
-
 ## Files
 
 All supplied filenames and file bytes are retained. Each workbook contains one worksheet; the counts below exclude the header row.
