@@ -204,14 +204,14 @@
     },
     {
       "name": "seac_annotation_resources_v1.1.0.zip",
-      "bytes": 649992,
-      "sha256": "6843effdc005107f619e219b7574d3e65819ff636e396dfdb98a0eccb4ebf973",
+      "bytes": 649198,
+      "sha256": "f54a376d9d4218aba488fd5d2d2f50d22a787be9f77ee05574fa11a24674a72f",
       "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.1.0/seac_annotation_resources_v1.1.0.zip",
       "members": [
         {
           "path": "data/annotations/README.md",
-          "bytes": 3837,
-          "sha256": "c5ed70c8b7139bf31452f29bb2f11998249228f7a35f46276ffd0c5a6452207d"
+          "bytes": 2492,
+          "sha256": "46cae198653e08746f331a551f87f22600158e12e9512d6101a711a13e0d3a22"
         },
         {
           "path": "data/annotations/SHA256SUMS.txt",
@@ -280,8 +280,8 @@
         },
         {
           "path": "docs/annotation/README.md",
-          "bytes": 529,
-          "sha256": "a63aa6b781f955b0fe513a1d6b4dc46d253e4f14c4d9e35bbeda6a56424a02f8"
+          "bytes": 179,
+          "sha256": "94d8559d19ac8a79e565b043377a58ba1ecfd1b43afacb43cc213509a2fff548"
         }
       ],
       "resource_type": "synthetic_demonstration_annotation_resources"
@@ -296,7 +296,8 @@
   "changes": [
     "Add ten unchanged English synthetic-demonstration workbooks and the annotation protocol.",
     "Add annotation documentation, file-level checksums and one convenient ZIP.",
-    "Preserve all 306 source documents and existing evidence/graph snapshot bytes."
+    "Preserve all 306 source documents and existing evidence/graph snapshot bytes.",
+    "Refresh annotation ZIP with user-edited README files and update release checksums."
   ],
   "metadata_files": [
     {
@@ -401,5 +402,10 @@
         "format": "PDF"
       }
     ]
+  },
+  "documentation_refresh": {
+    "readme_source_commit": "22c7bb7614528df6911b017169e5400e9f6038e9",
+    "previous_annotation_zip_sha256": "6843effdc005107f619e219b7574d3e65819ff636e396dfdb98a0eccb4ebf973",
+    "note": "Rebuilt annotation ZIP using the user-edited README files. All eleven supplied workbook/PDF bytes and evidence/graph snapshots are unchanged."
   }
 }
