@@ -38,5 +38,3 @@ docs/annotation/
 [manifest.json](manifest.json) records the repository path, size, SHA-256, worksheet and data-row count of each supplied file. [SHA256SUMS.txt](SHA256SUMS.txt) covers exactly the ten workbooks and protocol; paths are relative to the repository root. Run `sha256sum -c data/annotations/SHA256SUMS.txt` from that root, or compare hashes with PowerShell `Get-FileHash`.
 
 For a single download, use `seac_annotation_resources_v1.1.0.zip` in the release assets. Extract it alongside the existing repository structure; the ZIP includes the workbooks, protocol and accompanying documentation/manifests. The 306-source-document collection and processed evidence/graph snapshots are separate resources described in [data/processed](../processed/README.md).
-
-No workbook or PDF was edited, recalculated or translated during this upload. No API implementation, credentials or connection settings are included.
