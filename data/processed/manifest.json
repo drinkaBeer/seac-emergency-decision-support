@@ -118,7 +118,7 @@
   "packages": [
     {
       "bytes": 79484096,
-      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.0.1/seac_evidence_store_v1.0.0.zip",
+      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.1.0/seac_evidence_store_v1.0.0.zip",
       "members": [
         {
           "bytes": 348884992,
@@ -146,7 +146,7 @@
     },
     {
       "bytes": 64507107,
-      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.0.1/seac_knowledge_graph_v1.0.0.zip",
+      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.1.0/seac_knowledge_graph_v1.0.0.zip",
       "members": [
         {
           "bytes": 87642838,
@@ -201,31 +201,205 @@
       ],
       "name": "seac_knowledge_graph_v1.0.0.zip",
       "sha256": "b120c51b00fed0811e2bb9c1037cba71730e168ff62ff88beb160e4c19ffa76e"
+    },
+    {
+      "name": "seac_annotation_resources_v1.1.0.zip",
+      "bytes": 649992,
+      "sha256": "6843effdc005107f619e219b7574d3e65819ff636e396dfdb98a0eccb4ebf973",
+      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.1.0/seac_annotation_resources_v1.1.0.zip",
+      "members": [
+        {
+          "path": "data/annotations/README.md",
+          "bytes": 3837,
+          "sha256": "c5ed70c8b7139bf31452f29bb2f11998249228f7a35f46276ffd0c5a6452207d"
+        },
+        {
+          "path": "data/annotations/SHA256SUMS.txt",
+          "bytes": 1394,
+          "sha256": "6a6acaa97d30a7200951e6c7d5b2c9acc109063dd63da94613e27982be09afdf"
+        },
+        {
+          "path": "data/annotations/manifest.json",
+          "bytes": 3371,
+          "sha256": "ca5d416868119925b627adb9ea2c0baea7e35610613a20a9bf4630a160675352"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Action_Category.xlsx",
+          "bytes": 23579,
+          "sha256": "97bb16d7061246fcf5bb0914261ad85f274424a13c74764e3359f3202759164c"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Action_Transition.xlsx",
+          "bytes": 27019,
+          "sha256": "cf4e24dd26cc1e8cee3cbc7fbc9f8e03fdb43c2ddcf49b330ad8d4353424cfb5"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Citation_Support.xlsx",
+          "bytes": 44141,
+          "sha256": "fc3143b17095a2c8ef101ec065a78b5a26d4968d4fea51a102cee6790b503f80"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Cognitive_Status.xlsx",
+          "bytes": 40635,
+          "sha256": "9904ba70fd9941b0035a88c17a35d4d1f47f92fdc0ac1214f20bbf9248e4aca5"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Entity_Recognition.xlsx",
+          "bytes": 182701,
+          "sha256": "c0dea4ac64fd7eb64055d183f122cb449286f7ece6e7832f829fd4c902eeed85"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Gate_Reference.xlsx",
+          "bytes": 43453,
+          "sha256": "521429fbb6efc7add66aa91ce456067308816dec00bdb79b38b51562394761bd"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Incident_State.xlsx",
+          "bytes": 53039,
+          "sha256": "3b24570ed4e2dce77341c94dc391776a09227bf7af17a8dae6dd4f03c36e1249"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Information_Request.xlsx",
+          "bytes": 6878,
+          "sha256": "047fcd200196d796339b7703978ab7d962e89b65f8113f24039940bad7c9d212"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Relation_Extraction.xlsx",
+          "bytes": 94376,
+          "sha256": "4d81eb76efc306e17d1853ea0a5c963f861da24ae3eefd1623e6866e834a57b7"
+        },
+        {
+          "path": "data/annotations/synthetic_demo/english/Scenarios.xlsx",
+          "bytes": 11363,
+          "sha256": "45bc43c62a3a0d53ca162200260cb93b7c89c9f1ec9621f153ebc87376356233"
+        },
+        {
+          "path": "docs/annotation/Annotation_Protocol.pdf",
+          "bytes": 205283,
+          "sha256": "fd1846b0554ca70bbb5db5dbb3144c3f4730b3faa4d509ed133ae8809ea9f1c7"
+        },
+        {
+          "path": "docs/annotation/README.md",
+          "bytes": 529,
+          "sha256": "a63aa6b781f955b0fe513a1d6b4dc46d253e4f14c4d9e35bbeda6a56424a02f8"
+        }
+      ],
+      "resource_type": "synthetic_demonstration_annotation_resources"
     }
   ],
   "publication_scope": "Data snapshots, Cypher data restoration, manifests and documentation only. No API service implementation, credentials, connection configuration, runtime logs or model-call cache.",
-  "release_tag": "data-v1.0.1",
-  "release_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/tag/data-v1.0.1",
+  "release_tag": "data-v1.1.0",
+  "release_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/tag/data-v1.1.0",
   "status": "prepared_and_locally_verified",
   "data_snapshot_version": "1.0.0",
-  "packaging_version": "1.0.1",
+  "packaging_version": "1.1.0",
   "changes": [
-    "25 source directories renamed to English; original filenames and contents retained.",
-    "Current documents.csv and folder_name_mapping.json included as standalone release assets.",
-    "Validated v1.0.0 evidence and graph ZIPs reused byte-for-byte; database properties and legacy paths preserved."
+    "Add ten unchanged English synthetic-demonstration workbooks and the annotation protocol.",
+    "Add annotation documentation, file-level checksums and one convenient ZIP.",
+    "Preserve all 306 source documents and existing evidence/graph snapshot bytes."
   ],
   "metadata_files": [
     {
       "name": "documents.csv",
       "bytes": 135162,
       "sha256": "fc5c3d4939c28782ecdec9dc6e6705662f4f0df9ae7b76fde52c4923ef5f703e",
-      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.0.1/documents.csv"
+      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.1.0/documents.csv"
     },
     {
       "name": "folder_name_mapping.json",
       "bytes": 5904,
       "sha256": "67f69c92f5c7939600df594674bcffa170501121b1966cb8c5fd394fa1132ece",
-      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.0.1/folder_name_mapping.json"
+      "download_url": "https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.1.0/folder_name_mapping.json"
     }
-  ]
+  ],
+  "previous_release_tag": "data-v1.0.1",
+  "annotation_resources": {
+    "release_tag": "data-v1.1.0",
+    "resource_type": "synthetic_demonstration_annotation_resources",
+    "language": "English",
+    "provenance": "User-provided English copies from a working directory explicitly named SYNTHETIC_DEMO; files distributed unchanged.",
+    "scope_note": "Demonstration tables and annotation protocol. Not verified raw expert annotations or evidence of reported experimental results.",
+    "counts": {
+      "workbooks": 10,
+      "protocol_pdfs": 1
+    },
+    "files": [
+      {
+        "path": "data/annotations/synthetic_demo/english/Action_Category.xlsx",
+        "bytes": 23579,
+        "sha256": "97bb16d7061246fcf5bb0914261ad85f274424a13c74764e3359f3202759164c",
+        "worksheet": "Action_Category",
+        "data_rows": 320
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Action_Transition.xlsx",
+        "bytes": 27019,
+        "sha256": "cf4e24dd26cc1e8cee3cbc7fbc9f8e03fdb43c2ddcf49b330ad8d4353424cfb5",
+        "worksheet": "Action_Transition",
+        "data_rows": 256
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Citation_Support.xlsx",
+        "bytes": 44141,
+        "sha256": "fc3143b17095a2c8ef101ec065a78b5a26d4968d4fea51a102cee6790b503f80",
+        "worksheet": "Citation_Support",
+        "data_rows": 600
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Cognitive_Status.xlsx",
+        "bytes": 40635,
+        "sha256": "9904ba70fd9941b0035a88c17a35d4d1f47f92fdc0ac1214f20bbf9248e4aca5",
+        "worksheet": "Cognitive_Status",
+        "data_rows": 635
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Entity_Recognition.xlsx",
+        "bytes": 182701,
+        "sha256": "c0dea4ac64fd7eb64055d183f122cb449286f7ece6e7832f829fd4c902eeed85",
+        "worksheet": "Entity_Recognition",
+        "data_rows": 2473
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Gate_Reference.xlsx",
+        "bytes": 43453,
+        "sha256": "521429fbb6efc7add66aa91ce456067308816dec00bdb79b38b51562394761bd",
+        "worksheet": "Gate_Reference",
+        "data_rows": 443
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Incident_State.xlsx",
+        "bytes": 53039,
+        "sha256": "3b24570ed4e2dce77341c94dc391776a09227bf7af17a8dae6dd4f03c36e1249",
+        "worksheet": "Incident_State",
+        "data_rows": 739
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Information_Request.xlsx",
+        "bytes": 6878,
+        "sha256": "047fcd200196d796339b7703978ab7d962e89b65f8113f24039940bad7c9d212",
+        "worksheet": "Information_Request",
+        "data_rows": 10
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Relation_Extraction.xlsx",
+        "bytes": 94376,
+        "sha256": "4d81eb76efc306e17d1853ea0a5c963f861da24ae3eefd1623e6866e834a57b7",
+        "worksheet": "Relation_Extraction",
+        "data_rows": 1250
+      },
+      {
+        "path": "data/annotations/synthetic_demo/english/Scenarios.xlsx",
+        "bytes": 11363,
+        "sha256": "45bc43c62a3a0d53ca162200260cb93b7c89c9f1ec9621f153ebc87376356233",
+        "worksheet": "Scenarios",
+        "data_rows": 40
+      },
+      {
+        "path": "docs/annotation/Annotation_Protocol.pdf",
+        "bytes": 205283,
+        "sha256": "fd1846b0554ca70bbb5db5dbb3144c3f4730b3faa4d509ed133ae8809ea9f1c7",
+        "format": "PDF"
+      }
+    ]
+  }
 }
