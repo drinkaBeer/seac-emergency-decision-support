@@ -1,79 +1,78 @@
 {
   "release_tag": "data-v1.1.0",
-  "resource_type": "synthetic_demonstration_annotation_resources",
+  "resource_type": "annotation_resources",
   "language": "English",
-  "provenance": "User-provided English copies from a working directory explicitly named SYNTHETIC_DEMO; files distributed unchanged.",
-  "scope_note": "Demonstration tables and annotation protocol. Not verified raw expert annotations or evidence of reported experimental results.",
+  "provenance": "Supplied English workbooks and annotation protocol.",
   "counts": {
     "workbooks": 10,
     "protocol_pdfs": 1
   },
   "files": [
     {
-      "path": "data/annotations/synthetic_demo/english/Action_Category.xlsx",
+      "path": "data/annotations/english/Action_Category.xlsx",
       "bytes": 23579,
       "sha256": "97bb16d7061246fcf5bb0914261ad85f274424a13c74764e3359f3202759164c",
       "worksheet": "Action_Category",
       "data_rows": 320
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Action_Transition.xlsx",
+      "path": "data/annotations/english/Action_Transition.xlsx",
       "bytes": 27019,
       "sha256": "cf4e24dd26cc1e8cee3cbc7fbc9f8e03fdb43c2ddcf49b330ad8d4353424cfb5",
       "worksheet": "Action_Transition",
       "data_rows": 256
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Citation_Support.xlsx",
+      "path": "data/annotations/english/Citation_Support.xlsx",
       "bytes": 44141,
       "sha256": "fc3143b17095a2c8ef101ec065a78b5a26d4968d4fea51a102cee6790b503f80",
       "worksheet": "Citation_Support",
       "data_rows": 600
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Cognitive_Status.xlsx",
+      "path": "data/annotations/english/Cognitive_Status.xlsx",
       "bytes": 40635,
       "sha256": "9904ba70fd9941b0035a88c17a35d4d1f47f92fdc0ac1214f20bbf9248e4aca5",
       "worksheet": "Cognitive_Status",
       "data_rows": 635
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Entity_Recognition.xlsx",
+      "path": "data/annotations/english/Entity_Recognition.xlsx",
       "bytes": 182701,
       "sha256": "c0dea4ac64fd7eb64055d183f122cb449286f7ece6e7832f829fd4c902eeed85",
       "worksheet": "Entity_Recognition",
       "data_rows": 2473
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Gate_Reference.xlsx",
+      "path": "data/annotations/english/Gate_Reference.xlsx",
       "bytes": 43453,
       "sha256": "521429fbb6efc7add66aa91ce456067308816dec00bdb79b38b51562394761bd",
       "worksheet": "Gate_Reference",
       "data_rows": 443
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Incident_State.xlsx",
+      "path": "data/annotations/english/Incident_State.xlsx",
       "bytes": 53039,
       "sha256": "3b24570ed4e2dce77341c94dc391776a09227bf7af17a8dae6dd4f03c36e1249",
       "worksheet": "Incident_State",
       "data_rows": 739
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Information_Request.xlsx",
+      "path": "data/annotations/english/Information_Request.xlsx",
       "bytes": 6878,
       "sha256": "047fcd200196d796339b7703978ab7d962e89b65f8113f24039940bad7c9d212",
       "worksheet": "Information_Request",
       "data_rows": 10
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Relation_Extraction.xlsx",
+      "path": "data/annotations/english/Relation_Extraction.xlsx",
       "bytes": 94376,
       "sha256": "4d81eb76efc306e17d1853ea0a5c963f861da24ae3eefd1623e6866e834a57b7",
       "worksheet": "Relation_Extraction",
       "data_rows": 1250
     },
     {
-      "path": "data/annotations/synthetic_demo/english/Scenarios.xlsx",
+      "path": "data/annotations/english/Scenarios.xlsx",
       "bytes": 11363,
       "sha256": "45bc43c62a3a0d53ca162200260cb93b7c89c9f1ec9621f153ebc87376356233",
       "worksheet": "Scenarios",

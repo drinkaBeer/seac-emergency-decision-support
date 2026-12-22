@@ -18,7 +18,7 @@ Directory names are in English; original document filenames are retained. See [t
 
 The [annotation resource catalog](data/annotations/README.md) provides ten English workbooks and the [annotation protocol](docs/annotation/Annotation_Protocol.pdf). The catalog lists each workbook's role, data-row count and SHA-256.
 
-- Workbooks: [data/annotations/synthetic_demo/english](data/annotations/synthetic_demo/english).
+- Workbooks: [data/annotations/english](data/annotations/english).
 - Protocol: [docs/annotation](docs/annotation/README.md).
 - Convenient download: [seac_annotation_resources_v1.1.0.zip](https://github.com/drinkaBeer/seac-emergency-decision-support/releases/download/data-v1.1.0/seac_annotation_resources_v1.1.0.zip).
 

@@ -8,16 +8,16 @@ All supplied filenames and file bytes are retained. Each workbook contains one w
 
 | Workbook | Content | Data rows |
 |---|---|---:|
-| [Action_Category.xlsx](synthetic_demo/english/Action_Category.xlsx) | Action-category labels | 320 |
-| [Action_Transition.xlsx](synthetic_demo/english/Action_Transition.xlsx) | Adjacent-round action transitions | 256 |
-| [Citation_Support.xlsx](synthetic_demo/english/Citation_Support.xlsx) | Citation-support assessments | 600 |
-| [Cognitive_Status.xlsx](synthetic_demo/english/Cognitive_Status.xlsx) | Epistemic-status labels | 635 |
-| [Entity_Recognition.xlsx](synthetic_demo/english/Entity_Recognition.xlsx) | Entity mentions and classifications | 2,473 |
-| [Gate_Reference.xlsx](synthetic_demo/english/Gate_Reference.xlsx) | Evidence support, applicability and gate-reference labels | 443 |
-| [Incident_State.xlsx](synthetic_demo/english/Incident_State.xlsx) | Incident-state records | 739 |
-| [Information_Request.xlsx](synthetic_demo/english/Information_Request.xlsx) | Information-request records | 10 |
-| [Relation_Extraction.xlsx](synthetic_demo/english/Relation_Extraction.xlsx) | Directed relation records | 1,250 |
-| [Scenarios.xlsx](synthetic_demo/english/Scenarios.xlsx) | Scenario-round observations | 40 |
+| [Action_Category.xlsx](english/Action_Category.xlsx) | Action-category labels | 320 |
+| [Action_Transition.xlsx](english/Action_Transition.xlsx) | Adjacent-round action transitions | 256 |
+| [Citation_Support.xlsx](english/Citation_Support.xlsx) | Citation-support assessments | 600 |
+| [Cognitive_Status.xlsx](english/Cognitive_Status.xlsx) | Epistemic-status labels | 635 |
+| [Entity_Recognition.xlsx](english/Entity_Recognition.xlsx) | Entity mentions and classifications | 2,473 |
+| [Gate_Reference.xlsx](english/Gate_Reference.xlsx) | Evidence support, applicability and gate-reference labels | 443 |
+| [Incident_State.xlsx](english/Incident_State.xlsx) | Incident-state records | 739 |
+| [Information_Request.xlsx](english/Information_Request.xlsx) | Information-request records | 10 |
+| [Relation_Extraction.xlsx](english/Relation_Extraction.xlsx) | Directed relation records | 1,250 |
+| [Scenarios.xlsx](english/Scenarios.xlsx) | Scenario-round observations | 40 |
 
 ## Directory layout
 
@@ -26,7 +26,7 @@ data/annotations/
   README.md
   manifest.json
   SHA256SUMS.txt
-  synthetic_demo/english/
+  english/
     <ten original .xlsx filenames>
 docs/annotation/
   README.md

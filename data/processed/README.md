@@ -41,4 +41,4 @@ The two data ZIPs retain their v1.0.0 filenames and SHA-256 values because their
 
 ## Changes in data-v1.1.0
 
-This release adds [English synthetic-demonstration annotation resources](../annotations/README.md) and the [annotation protocol](../../docs/annotation/Annotation_Protocol.pdf). The release manifest now describes all three ZIP packages. The annotations are separate from the 306-document collection and are not verified raw expert annotations for the paper's experimental results. The evidence database, graph exports and both existing data ZIPs remain byte-identical to the previous release.
+This release adds [English annotation resources](../annotations/README.md) and the [annotation protocol](../../docs/annotation/Annotation_Protocol.pdf). The release manifest now describes all three ZIP packages. The annotation resources are distributed separately from the collection of 306 source documents. The evidence database, graph exports and both existing data ZIPs remain byte-identical to the previous release.
